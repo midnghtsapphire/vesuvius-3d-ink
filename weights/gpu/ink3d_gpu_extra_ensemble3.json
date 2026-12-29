@@ -1,0 +1,19 @@
+{
+  "format": "ink3d-ensemble-v1",
+  "name": "gpu_cv_extra_ensemble3_tta",
+  "description": "Default published model (v0.2.0): probability average of three independently seeded Ink3D-SheetNet models trained on the 28 CV training chunks plus 152 extra chunks (180 chunks from PHerc1667, PHerc0139, PHerc0009B, PHerc0500P2), with 8-flip test-time augmentation.",
+  "model_class": "Ink3DSheetUNet",
+  "in_channels": 5,
+  "base_channels": 16,
+  "members": [
+    "cv_extra_seed42.pt",
+    "cv_extra_seed43.pt",
+    "cv_extra_seed44.pt"
+  ],
+  "combination": "mean of per-member sigmoid probabilities",
+  "tta": true,
+  "tta_transforms": "all 8 combinations of flips along z, y, x",
+  "voxel_size_um_train": 9.6,
+  "preferred_recto_slab_voxels": 5,
+  "held_out_metrics_source": "results/gpu/gpu_results.json -> models.gpu_cv_extra_ensemble3.tta"
+}

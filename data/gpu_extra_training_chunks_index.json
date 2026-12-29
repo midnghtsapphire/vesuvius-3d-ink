@@ -1,0 +1,6690 @@
+[
+ {
+  "file": "PHerc0009B_z48_y32_x30.npz",
+  "scroll": "PHerc0009B",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0009B/volumes/20250820154339-2.401um-0.3m-77keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   48,
+   32,
+   30
+  ],
+  "level2_bbox_zyx": [
+   [
+    6144,
+    6272
+   ],
+   [
+    4096,
+    4224
+   ],
+   [
+    3840,
+    3968
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24576,
+    25088
+   ],
+   [
+    16384,
+    16896
+   ],
+   [
+    15360,
+    15872
+   ]
+  ],
+  "n_ink_voxels": 1202,
+  "n_neg_voxels": 113,
+  "n_verso_voxels": 0,
+  "vol_mean": 111.94359683990479,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z28_y30_x16.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   30,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    3840,
+    3968
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    15360,
+    15872
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 1532,
+  "n_neg_voxels": 1206,
+  "n_verso_voxels": 0,
+  "vol_mean": 72.9192385673523,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc0139_z28_y28_x15.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   28,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    3584,
+    3712
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    14336,
+    14848
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 2495,
+  "n_neg_voxels": 632,
+  "n_verso_voxels": 0,
+  "vol_mean": 64.03439044952393,
+  "vol_nonzero_frac": 0.9999957084655762
+ },
+ {
+  "file": "PHerc0139_z33_y31_x28.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   33,
+   31,
+   28
+  ],
+  "level2_bbox_zyx": [
+   [
+    4224,
+    4352
+   ],
+   [
+    3968,
+    4096
+   ],
+   [
+    3584,
+    3712
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    16896,
+    17408
+   ],
+   [
+    15872,
+    16384
+   ],
+   [
+    14336,
+    14848
+   ]
+  ],
+  "n_ink_voxels": 2669,
+  "n_neg_voxels": 2622,
+  "n_verso_voxels": 0,
+  "vol_mean": 59.50420093536377,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc0139_z27_y29_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   29,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    3712,
+    3840
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    14848,
+    15360
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 3895,
+  "n_neg_voxels": 1492,
+  "n_verso_voxels": 0,
+  "vol_mean": 66.09105587005615,
+  "vol_nonzero_frac": 0.9999985694885254
+ },
+ {
+  "file": "PHerc0139_z28_y19_x18.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   19,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 1333,
+  "n_neg_voxels": 497,
+  "n_verso_voxels": 0,
+  "vol_mean": 58.525816440582275,
+  "vol_nonzero_frac": 0.9999899864196777
+ },
+ {
+  "file": "PHerc0139_z26_y31_x20.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   26,
+   31,
+   20
+  ],
+  "level2_bbox_zyx": [
+   [
+    3328,
+    3456
+   ],
+   [
+    3968,
+    4096
+   ],
+   [
+    2560,
+    2688
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13312,
+    13824
+   ],
+   [
+    15872,
+    16384
+   ],
+   [
+    10240,
+    10752
+   ]
+  ],
+  "n_ink_voxels": 2673,
+  "n_neg_voxels": 1473,
+  "n_verso_voxels": 0,
+  "vol_mean": 64.26512479782104,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z36_y18_x24.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   36,
+   18,
+   24
+  ],
+  "level2_bbox_zyx": [
+   [
+    4608,
+    4736
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    3072,
+    3200
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    18432,
+    18944
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    12288,
+    12800
+   ]
+  ],
+  "n_ink_voxels": 1280,
+  "n_neg_voxels": 1155,
+  "n_verso_voxels": 0,
+  "vol_mean": 68.26328325271606,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z30_y28_x33.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   28,
+   33
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    3584,
+    3712
+   ],
+   [
+    4224,
+    4352
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    14336,
+    14848
+   ],
+   [
+    16896,
+    17408
+   ]
+  ],
+  "n_ink_voxels": 2842,
+  "n_neg_voxels": 1858,
+  "n_verso_voxels": 0,
+  "vol_mean": 84.60643577575684,
+  "vol_nonzero_frac": 0.9999966621398926
+ },
+ {
+  "file": "PHerc0139_z31_y27_x16.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   31,
+   27,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    3968,
+    4096
+   ],
+   [
+    3456,
+    3584
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15872,
+    16384
+   ],
+   [
+    13824,
+    14336
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 1800,
+  "n_neg_voxels": 2871,
+  "n_verso_voxels": 0,
+  "vol_mean": 79.9869818687439,
+  "vol_nonzero_frac": 0.9999942779541016
+ },
+ {
+  "file": "PHerc0139_z30_y34_x20.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   34,
+   20
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    4352,
+    4480
+   ],
+   [
+    2560,
+    2688
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    17408,
+    17920
+   ],
+   [
+    10240,
+    10752
+   ]
+  ],
+  "n_ink_voxels": 6336,
+  "n_neg_voxels": 2361,
+  "n_verso_voxels": 0,
+  "vol_mean": 71.17909908294678,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z23_y32_x27.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   23,
+   32,
+   27
+  ],
+  "level2_bbox_zyx": [
+   [
+    2944,
+    3072
+   ],
+   [
+    4096,
+    4224
+   ],
+   [
+    3456,
+    3584
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    11776,
+    12288
+   ],
+   [
+    16384,
+    16896
+   ],
+   [
+    13824,
+    14336
+   ]
+  ],
+  "n_ink_voxels": 2325,
+  "n_neg_voxels": 1233,
+  "n_verso_voxels": 0,
+  "vol_mean": 76.44281816482544,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z26_y18_x20.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   26,
+   18,
+   20
+  ],
+  "level2_bbox_zyx": [
+   [
+    3328,
+    3456
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    2560,
+    2688
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13312,
+    13824
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    10240,
+    10752
+   ]
+  ],
+  "n_ink_voxels": 1135,
+  "n_neg_voxels": 2218,
+  "n_verso_voxels": 0,
+  "vol_mean": 63.92127275466919,
+  "vol_nonzero_frac": 0.9999985694885254
+ },
+ {
+  "file": "PHerc0139_z24_y25_x15.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   24,
+   25,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    3072,
+    3200
+   ],
+   [
+    3200,
+    3328
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    12288,
+    12800
+   ],
+   [
+    12800,
+    13312
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 1111,
+  "n_neg_voxels": 5116,
+  "n_verso_voxels": 0,
+  "vol_mean": 61.81757593154907,
+  "vol_nonzero_frac": 0.9999966621398926
+ },
+ {
+  "file": "PHerc0139_z29_y31_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   31,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    3968,
+    4096
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    15872,
+    16384
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 1890,
+  "n_neg_voxels": 3887,
+  "n_verso_voxels": 0,
+  "vol_mean": 70.54620265960693,
+  "vol_nonzero_frac": 0.999997615814209
+ },
+ {
+  "file": "PHerc0139_z28_y32_x27.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   32,
+   27
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    4096,
+    4224
+   ],
+   [
+    3456,
+    3584
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    16384,
+    16896
+   ],
+   [
+    13824,
+    14336
+   ]
+  ],
+  "n_ink_voxels": 259,
+  "n_neg_voxels": 4785,
+  "n_verso_voxels": 0,
+  "vol_mean": 77.3561544418335,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc0139_z24_y18_x25.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   24,
+   18,
+   25
+  ],
+  "level2_bbox_zyx": [
+   [
+    3072,
+    3200
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    3200,
+    3328
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    12288,
+    12800
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    12800,
+    13312
+   ]
+  ],
+  "n_ink_voxels": 739,
+  "n_neg_voxels": 3697,
+  "n_verso_voxels": 0,
+  "vol_mean": 67.68565273284912,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc0139_z31_y23_x36.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   31,
+   23,
+   36
+  ],
+  "level2_bbox_zyx": [
+   [
+    3968,
+    4096
+   ],
+   [
+    2944,
+    3072
+   ],
+   [
+    4608,
+    4736
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15872,
+    16384
+   ],
+   [
+    11776,
+    12288
+   ],
+   [
+    18432,
+    18944
+   ]
+  ],
+  "n_ink_voxels": 1042,
+  "n_neg_voxels": 2199,
+  "n_verso_voxels": 0,
+  "vol_mean": 80.70609045028687,
+  "vol_nonzero_frac": 0.9999756813049316
+ },
+ {
+  "file": "PHerc0139_z25_y21_x20.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   25,
+   21,
+   20
+  ],
+  "level2_bbox_zyx": [
+   [
+    3200,
+    3328
+   ],
+   [
+    2688,
+    2816
+   ],
+   [
+    2560,
+    2688
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    12800,
+    13312
+   ],
+   [
+    10752,
+    11264
+   ],
+   [
+    10240,
+    10752
+   ]
+  ],
+  "n_ink_voxels": 1718,
+  "n_neg_voxels": 585,
+  "n_verso_voxels": 0,
+  "vol_mean": 58.92966318130493,
+  "vol_nonzero_frac": 0.9999575614929199
+ },
+ {
+  "file": "PHerc0139_z29_y30_x18.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   30,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    3840,
+    3968
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    15360,
+    15872
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 6344,
+  "n_neg_voxels": 7929,
+  "n_verso_voxels": 0,
+  "vol_mean": 58.0018367767334,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc0139_z35_y26_x35.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   35,
+   26,
+   35
+  ],
+  "level2_bbox_zyx": [
+   [
+    4480,
+    4608
+   ],
+   [
+    3328,
+    3456
+   ],
+   [
+    4480,
+    4608
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17920,
+    18432
+   ],
+   [
+    13312,
+    13824
+   ],
+   [
+    17920,
+    18432
+   ]
+  ],
+  "n_ink_voxels": 1495,
+  "n_neg_voxels": 1716,
+  "n_verso_voxels": 0,
+  "vol_mean": 77.8221549987793,
+  "vol_nonzero_frac": 0.9999961853027344
+ },
+ {
+  "file": "PHerc0139_z24_y19_x24.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   24,
+   19,
+   24
+  ],
+  "level2_bbox_zyx": [
+   [
+    3072,
+    3200
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    3072,
+    3200
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    12288,
+    12800
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    12288,
+    12800
+   ]
+  ],
+  "n_ink_voxels": 597,
+  "n_neg_voxels": 372,
+  "n_verso_voxels": 0,
+  "vol_mean": 78.95362949371338,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z38_y27_x35.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   38,
+   27,
+   35
+  ],
+  "level2_bbox_zyx": [
+   [
+    4864,
+    4992
+   ],
+   [
+    3456,
+    3584
+   ],
+   [
+    4480,
+    4608
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    19456,
+    19968
+   ],
+   [
+    13824,
+    14336
+   ],
+   [
+    17920,
+    18432
+   ]
+  ],
+  "n_ink_voxels": 572,
+  "n_neg_voxels": 3376,
+  "n_verso_voxels": 0,
+  "vol_mean": 77.62532806396484,
+  "vol_nonzero_frac": 0.9999957084655762
+ },
+ {
+  "file": "PHerc0139_z27_y20_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   20,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 1707,
+  "n_neg_voxels": 1068,
+  "n_verso_voxels": 0,
+  "vol_mean": 56.63554286956787,
+  "vol_nonzero_frac": 0.9999704360961914
+ },
+ {
+  "file": "PHerc0139_z27_y31_x18.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   31,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    3968,
+    4096
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    15872,
+    16384
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 2481,
+  "n_neg_voxels": 1277,
+  "n_verso_voxels": 0,
+  "vol_mean": 63.63672113418579,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z39_y25_x36.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   39,
+   25,
+   36
+  ],
+  "level2_bbox_zyx": [
+   [
+    4992,
+    5120
+   ],
+   [
+    3200,
+    3328
+   ],
+   [
+    4608,
+    4736
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    19968,
+    20480
+   ],
+   [
+    12800,
+    13312
+   ],
+   [
+    18432,
+    18944
+   ]
+  ],
+  "n_ink_voxels": 1221,
+  "n_neg_voxels": 996,
+  "n_verso_voxels": 0,
+  "vol_mean": 77.52198648452759,
+  "vol_nonzero_frac": 0.9999957084655762
+ },
+ {
+  "file": "PHerc0139_z35_y23_x35.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   35,
+   23,
+   35
+  ],
+  "level2_bbox_zyx": [
+   [
+    4480,
+    4608
+   ],
+   [
+    2944,
+    3072
+   ],
+   [
+    4480,
+    4608
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17920,
+    18432
+   ],
+   [
+    11776,
+    12288
+   ],
+   [
+    17920,
+    18432
+   ]
+  ],
+  "n_ink_voxels": 1678,
+  "n_neg_voxels": 1437,
+  "n_verso_voxels": 0,
+  "vol_mean": 73.6350998878479,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc0139_z31_y29_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   31,
+   29,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3968,
+    4096
+   ],
+   [
+    3712,
+    3840
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15872,
+    16384
+   ],
+   [
+    14848,
+    15360
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 1528,
+  "n_neg_voxels": 2783,
+  "n_verso_voxels": 0,
+  "vol_mean": 70.1909532546997,
+  "vol_nonzero_frac": 0.999997615814209
+ },
+ {
+  "file": "PHerc0139_z30_y26_x16.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   26,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    3328,
+    3456
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    13312,
+    13824
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 4343,
+  "n_neg_voxels": 1315,
+  "n_verso_voxels": 0,
+  "vol_mean": 68.3070125579834,
+  "vol_nonzero_frac": 0.999997615814209
+ },
+ {
+  "file": "PHerc0139_z23_y35_x27.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   23,
+   35,
+   27
+  ],
+  "level2_bbox_zyx": [
+   [
+    2944,
+    3072
+   ],
+   [
+    4480,
+    4608
+   ],
+   [
+    3456,
+    3584
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    11776,
+    12288
+   ],
+   [
+    17920,
+    18432
+   ],
+   [
+    13824,
+    14336
+   ]
+  ],
+  "n_ink_voxels": 3167,
+  "n_neg_voxels": 556,
+  "n_verso_voxels": 0,
+  "vol_mean": 69.07923793792725,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z34_y34_x22.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   34,
+   34,
+   22
+  ],
+  "level2_bbox_zyx": [
+   [
+    4352,
+    4480
+   ],
+   [
+    4352,
+    4480
+   ],
+   [
+    2816,
+    2944
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17408,
+    17920
+   ],
+   [
+    17408,
+    17920
+   ],
+   [
+    11264,
+    11776
+   ]
+  ],
+  "n_ink_voxels": 3454,
+  "n_neg_voxels": 2261,
+  "n_verso_voxels": 0,
+  "vol_mean": 72.38599681854248,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z30_y18_x23.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   18,
+   23
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    2944,
+    3072
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    11776,
+    12288
+   ]
+  ],
+  "n_ink_voxels": 93,
+  "n_neg_voxels": 1388,
+  "n_verso_voxels": 0,
+  "vol_mean": 74.97930669784546,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z25_y32_x18.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   25,
+   32,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    3200,
+    3328
+   ],
+   [
+    4096,
+    4224
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    12800,
+    13312
+   ],
+   [
+    16384,
+    16896
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 974,
+  "n_neg_voxels": 2192,
+  "n_verso_voxels": 0,
+  "vol_mean": 64.64306974411011,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z34_y26_x35.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   34,
+   26,
+   35
+  ],
+  "level2_bbox_zyx": [
+   [
+    4352,
+    4480
+   ],
+   [
+    3328,
+    3456
+   ],
+   [
+    4480,
+    4608
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17408,
+    17920
+   ],
+   [
+    13312,
+    13824
+   ],
+   [
+    17920,
+    18432
+   ]
+  ],
+  "n_ink_voxels": 977,
+  "n_neg_voxels": 956,
+  "n_verso_voxels": 0,
+  "vol_mean": 81.55669593811035,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc0139_z30_y30_x18.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   30,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    3840,
+    3968
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    15360,
+    15872
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 1781,
+  "n_neg_voxels": 3503,
+  "n_verso_voxels": 0,
+  "vol_mean": 57.775137424468994,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z26_y20_x25.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   26,
+   20,
+   25
+  ],
+  "level2_bbox_zyx": [
+   [
+    3328,
+    3456
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    3200,
+    3328
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13312,
+    13824
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    12800,
+    13312
+   ]
+  ],
+  "n_ink_voxels": 995,
+  "n_neg_voxels": 2043,
+  "n_verso_voxels": 0,
+  "vol_mean": 73.34188556671143,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z30_y29_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   29,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    3712,
+    3840
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    14848,
+    15360
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 946,
+  "n_neg_voxels": 4249,
+  "n_verso_voxels": 0,
+  "vol_mean": 65.70644569396973,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc0139_z35_y25_x36.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   35,
+   25,
+   36
+  ],
+  "level2_bbox_zyx": [
+   [
+    4480,
+    4608
+   ],
+   [
+    3200,
+    3328
+   ],
+   [
+    4608,
+    4736
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17920,
+    18432
+   ],
+   [
+    12800,
+    13312
+   ],
+   [
+    18432,
+    18944
+   ]
+  ],
+  "n_ink_voxels": 1130,
+  "n_neg_voxels": 1422,
+  "n_verso_voxels": 0,
+  "vol_mean": 91.67441463470459,
+  "vol_nonzero_frac": 0.999995231628418
+ },
+ {
+  "file": "PHerc0139_z31_y28_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   31,
+   28,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3968,
+    4096
+   ],
+   [
+    3584,
+    3712
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15872,
+    16384
+   ],
+   [
+    14336,
+    14848
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 1243,
+  "n_neg_voxels": 6875,
+  "n_verso_voxels": 0,
+  "vol_mean": 70.2410626411438,
+  "vol_nonzero_frac": 0.9999947547912598
+ },
+ {
+  "file": "PHerc0139_z35_y25_x35.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   35,
+   25,
+   35
+  ],
+  "level2_bbox_zyx": [
+   [
+    4480,
+    4608
+   ],
+   [
+    3200,
+    3328
+   ],
+   [
+    4480,
+    4608
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17920,
+    18432
+   ],
+   [
+    12800,
+    13312
+   ],
+   [
+    17920,
+    18432
+   ]
+  ],
+  "n_ink_voxels": 1162,
+  "n_neg_voxels": 1105,
+  "n_verso_voxels": 0,
+  "vol_mean": 66.21199321746826,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc0139_z30_y24_x36.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   24,
+   36
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    3072,
+    3200
+   ],
+   [
+    4608,
+    4736
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    12288,
+    12800
+   ],
+   [
+    18432,
+    18944
+   ]
+  ],
+  "n_ink_voxels": 770,
+  "n_neg_voxels": 2018,
+  "n_verso_voxels": 0,
+  "vol_mean": 82.97725534439087,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc0139_z27_y31_x19.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   31,
+   19
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    3968,
+    4096
+   ],
+   [
+    2432,
+    2560
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    15872,
+    16384
+   ],
+   [
+    9728,
+    10240
+   ]
+  ],
+  "n_ink_voxels": 797,
+  "n_neg_voxels": 8227,
+  "n_verso_voxels": 0,
+  "vol_mean": 62.172619342803955,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z28_y31_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   31,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    3968,
+    4096
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    15872,
+    16384
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 991,
+  "n_neg_voxels": 1849,
+  "n_verso_voxels": 0,
+  "vol_mean": 71.7852144241333,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc0139_z24_y26_x16.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   24,
+   26,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    3072,
+    3200
+   ],
+   [
+    3328,
+    3456
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    12288,
+    12800
+   ],
+   [
+    13312,
+    13824
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 258,
+  "n_neg_voxels": 193,
+  "n_verso_voxels": 0,
+  "vol_mean": 63.324761390686035,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc0139_z30_y31_x20.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   31,
+   20
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    3968,
+    4096
+   ],
+   [
+    2560,
+    2688
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    15872,
+    16384
+   ],
+   [
+    10240,
+    10752
+   ]
+  ],
+  "n_ink_voxels": 1305,
+  "n_neg_voxels": 1323,
+  "n_verso_voxels": 0,
+  "vol_mean": 57.006524085998535,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z27_y18_x19.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   18,
+   19
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    2432,
+    2560
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    9728,
+    10240
+   ]
+  ],
+  "n_ink_voxels": 1296,
+  "n_neg_voxels": 693,
+  "n_verso_voxels": 0,
+  "vol_mean": 62.169710636138916,
+  "vol_nonzero_frac": 0.999992847442627
+ },
+ {
+  "file": "PHerc0139_z38_y26_x36.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   38,
+   26,
+   36
+  ],
+  "level2_bbox_zyx": [
+   [
+    4864,
+    4992
+   ],
+   [
+    3328,
+    3456
+   ],
+   [
+    4608,
+    4736
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    19456,
+    19968
+   ],
+   [
+    13312,
+    13824
+   ],
+   [
+    18432,
+    18944
+   ]
+  ],
+  "n_ink_voxels": 1063,
+  "n_neg_voxels": 290,
+  "n_verso_voxels": 0,
+  "vol_mean": 77.88610649108887,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc0139_z25_y25_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   25,
+   25,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3200,
+    3328
+   ],
+   [
+    3200,
+    3328
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    12800,
+    13312
+   ],
+   [
+    12800,
+    13312
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 1793,
+  "n_neg_voxels": 710,
+  "n_verso_voxels": 0,
+  "vol_mean": 56.841232776641846,
+  "vol_nonzero_frac": 0.9999942779541016
+ },
+ {
+  "file": "PHerc0139_z27_y19_x18.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   19,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 1106,
+  "n_neg_voxels": 362,
+  "n_verso_voxels": 0,
+  "vol_mean": 61.26366376876831,
+  "vol_nonzero_frac": 0.9999756813049316
+ },
+ {
+  "file": "PHerc0139_z26_y25_x15.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   26,
+   25,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    3328,
+    3456
+   ],
+   [
+    3200,
+    3328
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13312,
+    13824
+   ],
+   [
+    12800,
+    13312
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 17,
+  "n_neg_voxels": 7140,
+  "n_verso_voxels": 0,
+  "vol_mean": 64.61494588851929,
+  "vol_nonzero_frac": 0.9999966621398926
+ },
+ {
+  "file": "PHerc0139_z30_y32_x21.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   32,
+   21
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    4096,
+    4224
+   ],
+   [
+    2688,
+    2816
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    16384,
+    16896
+   ],
+   [
+    10752,
+    11264
+   ]
+  ],
+  "n_ink_voxels": 556,
+  "n_neg_voxels": 2473,
+  "n_verso_voxels": 0,
+  "vol_mean": 57.52134704589844,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z27_y30_x18.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   30,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    3840,
+    3968
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    15360,
+    15872
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 1033,
+  "n_neg_voxels": 3677,
+  "n_verso_voxels": 0,
+  "vol_mean": 60.44460916519165,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z25_y23_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   25,
+   23,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3200,
+    3328
+   ],
+   [
+    2944,
+    3072
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    12800,
+    13312
+   ],
+   [
+    11776,
+    12288
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 891,
+  "n_neg_voxels": 9578,
+  "n_verso_voxels": 0,
+  "vol_mean": 54.19986867904663,
+  "vol_nonzero_frac": 0.9999885559082031
+ },
+ {
+  "file": "PHerc0139_z37_y17_x30.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   37,
+   17,
+   30
+  ],
+  "level2_bbox_zyx": [
+   [
+    4736,
+    4864
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    3840,
+    3968
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    18944,
+    19456
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    15360,
+    15872
+   ]
+  ],
+  "n_ink_voxels": 254,
+  "n_neg_voxels": 4719,
+  "n_verso_voxels": 0,
+  "vol_mean": 73.70189142227173,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z23_y25_x15.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   23,
+   25,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    2944,
+    3072
+   ],
+   [
+    3200,
+    3328
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    11776,
+    12288
+   ],
+   [
+    12800,
+    13312
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 437,
+  "n_neg_voxels": 424,
+  "n_verso_voxels": 0,
+  "vol_mean": 56.89736318588257,
+  "vol_nonzero_frac": 0.9999947547912598
+ },
+ {
+  "file": "PHerc0139_z26_y20_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   26,
+   20,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3328,
+    3456
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13312,
+    13824
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 1224,
+  "n_neg_voxels": 2822,
+  "n_verso_voxels": 0,
+  "vol_mean": 59.884926319122314,
+  "vol_nonzero_frac": 0.999995231628418
+ },
+ {
+  "file": "PHerc0139_z34_y34_x23.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   34,
+   34,
+   23
+  ],
+  "level2_bbox_zyx": [
+   [
+    4352,
+    4480
+   ],
+   [
+    4352,
+    4480
+   ],
+   [
+    2944,
+    3072
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17408,
+    17920
+   ],
+   [
+    17408,
+    17920
+   ],
+   [
+    11776,
+    12288
+   ]
+  ],
+  "n_ink_voxels": 1570,
+  "n_neg_voxels": 1502,
+  "n_verso_voxels": 0,
+  "vol_mean": 75.18849229812622,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc0139_z28_y32_x26.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   32,
+   26
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    4096,
+    4224
+   ],
+   [
+    3328,
+    3456
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    16384,
+    16896
+   ],
+   [
+    13312,
+    13824
+   ]
+  ],
+  "n_ink_voxels": 150,
+  "n_neg_voxels": 1013,
+  "n_verso_voxels": 0,
+  "vol_mean": 73.76975870132446,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc0139_z38_y17_x30.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   38,
+   17,
+   30
+  ],
+  "level2_bbox_zyx": [
+   [
+    4864,
+    4992
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    3840,
+    3968
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    19456,
+    19968
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    15360,
+    15872
+   ]
+  ],
+  "n_ink_voxels": 398,
+  "n_neg_voxels": 167,
+  "n_verso_voxels": 0,
+  "vol_mean": 72.81626749038696,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0139_z26_y26_x17.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   26,
+   26,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    3328,
+    3456
+   ],
+   [
+    3328,
+    3456
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13312,
+    13824
+   ],
+   [
+    13312,
+    13824
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 528,
+  "n_neg_voxels": 3797,
+  "n_verso_voxels": 0,
+  "vol_mean": 62.4150128364563,
+  "vol_nonzero_frac": 0.9999980926513672
+ },
+ {
+  "file": "PHerc0139_z28_y32_x28.npz",
+  "scroll": "PHerc0139",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0139/volumes/20260102150214-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   32,
+   28
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    4096,
+    4224
+   ],
+   [
+    3584,
+    3712
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    16384,
+    16896
+   ],
+   [
+    14336,
+    14848
+   ]
+  ],
+  "n_ink_voxels": 1549,
+  "n_neg_voxels": 400,
+  "n_verso_voxels": 0,
+  "vol_mean": 77.6818380355835,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc0500P2_z37_y18_x18.npz",
+  "scroll": "PHerc0500P2",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250526151718-2.215um-0.4m-111keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   37,
+   18,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    4736,
+    4864
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    18944,
+    19456
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 3066,
+  "n_neg_voxels": 1703,
+  "n_verso_voxels": 0,
+  "vol_mean": 65.53847742080688,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z44_y8_x15.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   44,
+   8,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    5632,
+    5760
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    22528,
+    23040
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 2717,
+  "n_neg_voxels": 126,
+  "n_verso_voxels": 39598,
+  "vol_mean": 63.28330659866333,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z15_y15_x18.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   15,
+   15,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    1920,
+    2048
+   ],
+   [
+    1920,
+    2048
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    7680,
+    8192
+   ],
+   [
+    7680,
+    8192
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 874,
+  "n_neg_voxels": 70,
+  "n_verso_voxels": 33465,
+  "vol_mean": 67.05948448181152,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z42_y12_x19.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   42,
+   12,
+   19
+  ],
+  "level2_bbox_zyx": [
+   [
+    5376,
+    5504
+   ],
+   [
+    1536,
+    1664
+   ],
+   [
+    2432,
+    2560
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    21504,
+    22016
+   ],
+   [
+    6144,
+    6656
+   ],
+   [
+    9728,
+    10240
+   ]
+  ],
+  "n_ink_voxels": 3522,
+  "n_neg_voxels": 1346,
+  "n_verso_voxels": 11363,
+  "vol_mean": 65.29773139953613,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z48_y7_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   48,
+   7,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    6144,
+    6272
+   ],
+   [
+    896,
+    1024
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24576,
+    25088
+   ],
+   [
+    3584,
+    4096
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 5687,
+  "n_neg_voxels": 612,
+  "n_verso_voxels": 1765,
+  "vol_mean": 68.39606714248657,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z37_y14_x17.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   37,
+   14,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    4736,
+    4864
+   ],
+   [
+    1792,
+    1920
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    18944,
+    19456
+   ],
+   [
+    7168,
+    7680
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 1750,
+  "n_neg_voxels": 1249,
+  "n_verso_voxels": 51952,
+  "vol_mean": 68.33241844177246,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z46_y19_x12.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   46,
+   19,
+   12
+  ],
+  "level2_bbox_zyx": [
+   [
+    5888,
+    6016
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1536,
+    1664
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    23552,
+    24064
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    6144,
+    6656
+   ]
+  ],
+  "n_ink_voxels": 1973,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 3621,
+  "vol_mean": 62.50073289871216,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z34_y10_x7.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   34,
+   10,
+   7
+  ],
+  "level2_bbox_zyx": [
+   [
+    4352,
+    4480
+   ],
+   [
+    1280,
+    1408
+   ],
+   [
+    896,
+    1024
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17408,
+    17920
+   ],
+   [
+    5120,
+    5632
+   ],
+   [
+    3584,
+    4096
+   ]
+  ],
+  "n_ink_voxels": 8671,
+  "n_neg_voxels": 8,
+  "n_verso_voxels": 11544,
+  "vol_mean": 70.46842956542969,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc1667_z52_y20_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   52,
+   20,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    6656,
+    6784
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    26624,
+    27136
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 5041,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 21690,
+  "vol_mean": 72.37786293029785,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z29_y10_x16.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   10,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    1280,
+    1408
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    5120,
+    5632
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 2641,
+  "n_neg_voxels": 3370,
+  "n_verso_voxels": 928,
+  "vol_mean": 66.35209560394287,
+  "vol_nonzero_frac": 0.9999909400939941
+ },
+ {
+  "file": "PHerc1667_z29_y17_x15.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   17,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 2568,
+  "n_neg_voxels": 2144,
+  "n_verso_voxels": 21884,
+  "vol_mean": 67.7017149925232,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z28_y17_x8.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   17,
+   8
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    1024,
+    1152
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    4096,
+    4608
+   ]
+  ],
+  "n_ink_voxels": 1951,
+  "n_neg_voxels": 1117,
+  "n_verso_voxels": 32362,
+  "vol_mean": 74.66304588317871,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z30_y7_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   7,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    896,
+    1024
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    3584,
+    4096
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 2304,
+  "n_neg_voxels": 1537,
+  "n_verso_voxels": 2585,
+  "vol_mean": 52.29222917556763,
+  "vol_nonzero_frac": 0.999995231628418
+ },
+ {
+  "file": "PHerc1667_z46_y19_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   46,
+   19,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    5888,
+    6016
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    23552,
+    24064
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 5158,
+  "n_neg_voxels": 626,
+  "n_verso_voxels": 1334,
+  "vol_mean": 61.94969654083252,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z42_y13_x19.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   42,
+   13,
+   19
+  ],
+  "level2_bbox_zyx": [
+   [
+    5376,
+    5504
+   ],
+   [
+    1664,
+    1792
+   ],
+   [
+    2432,
+    2560
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    21504,
+    22016
+   ],
+   [
+    6656,
+    7168
+   ],
+   [
+    9728,
+    10240
+   ]
+  ],
+  "n_ink_voxels": 3260,
+  "n_neg_voxels": 381,
+  "n_verso_voxels": 11024,
+  "vol_mean": 60.90398550033569,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z27_y19_x13.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   19,
+   13
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1664,
+    1792
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    6656,
+    7168
+   ]
+  ],
+  "n_ink_voxels": 966,
+  "n_neg_voxels": 912,
+  "n_verso_voxels": 15505,
+  "vol_mean": 62.01911640167236,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z42_y19_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   42,
+   19,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    5376,
+    5504
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    21504,
+    22016
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 3313,
+  "n_neg_voxels": 2268,
+  "n_verso_voxels": 18689,
+  "vol_mean": 61.385812282562256,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z27_y19_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   19,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 2762,
+  "n_neg_voxels": 1,
+  "n_verso_voxels": 13766,
+  "vol_mean": 64.17839527130127,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z47_y12_x20.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   47,
+   12,
+   20
+  ],
+  "level2_bbox_zyx": [
+   [
+    6016,
+    6144
+   ],
+   [
+    1536,
+    1664
+   ],
+   [
+    2560,
+    2688
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24064,
+    24576
+   ],
+   [
+    6144,
+    6656
+   ],
+   [
+    10240,
+    10752
+   ]
+  ],
+  "n_ink_voxels": 3262,
+  "n_neg_voxels": 865,
+  "n_verso_voxels": 1076,
+  "vol_mean": 63.46380090713501,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z43_y8_x16.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   43,
+   8,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    5504,
+    5632
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    22016,
+    22528
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 2893,
+  "n_neg_voxels": 1136,
+  "n_verso_voxels": 903,
+  "vol_mean": 58.293209075927734,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z46_y20_x12.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   46,
+   20,
+   12
+  ],
+  "level2_bbox_zyx": [
+   [
+    5888,
+    6016
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    1536,
+    1664
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    23552,
+    24064
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    6144,
+    6656
+   ]
+  ],
+  "n_ink_voxels": 2035,
+  "n_neg_voxels": 2574,
+  "n_verso_voxels": 3968,
+  "vol_mean": 66.05214357376099,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z50_y20_x16.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   50,
+   20,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    6400,
+    6528
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    25600,
+    26112
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 3961,
+  "n_neg_voxels": 2161,
+  "n_verso_voxels": 4168,
+  "vol_mean": 58.41330862045288,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z28_y7_x8.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   7,
+   8
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    896,
+    1024
+   ],
+   [
+    1024,
+    1152
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    3584,
+    4096
+   ],
+   [
+    4096,
+    4608
+   ]
+  ],
+  "n_ink_voxels": 2666,
+  "n_neg_voxels": 1392,
+  "n_verso_voxels": 65,
+  "vol_mean": 76.1657829284668,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z28_y19_x10.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   19,
+   10
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1280,
+    1408
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    5120,
+    5632
+   ]
+  ],
+  "n_ink_voxels": 4072,
+  "n_neg_voxels": 2706,
+  "n_verso_voxels": 8326,
+  "vol_mean": 65.79068899154663,
+  "vol_nonzero_frac": 0.999908447265625
+ },
+ {
+  "file": "PHerc1667_z42_y17_x10.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   42,
+   17,
+   10
+  ],
+  "level2_bbox_zyx": [
+   [
+    5376,
+    5504
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    1280,
+    1408
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    21504,
+    22016
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    5120,
+    5632
+   ]
+  ],
+  "n_ink_voxels": 2535,
+  "n_neg_voxels": 1605,
+  "n_verso_voxels": 2480,
+  "vol_mean": 66.09530925750732,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z52_y19_x10.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   52,
+   19,
+   10
+  ],
+  "level2_bbox_zyx": [
+   [
+    6656,
+    6784
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1280,
+    1408
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    26624,
+    27136
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    5120,
+    5632
+   ]
+  ],
+  "n_ink_voxels": 10455,
+  "n_neg_voxels": 3290,
+  "n_verso_voxels": 2202,
+  "vol_mean": 69.18202495574951,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z15_y16_x17.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   15,
+   16,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    1920,
+    2048
+   ],
+   [
+    2048,
+    2176
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    7680,
+    8192
+   ],
+   [
+    8192,
+    8704
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 1658,
+  "n_neg_voxels": 39,
+  "n_verso_voxels": 4739,
+  "vol_mean": 70.14465713500977,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z28_y8_x7.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   8,
+   7
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    896,
+    1024
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    3584,
+    4096
+   ]
+  ],
+  "n_ink_voxels": 1382,
+  "n_neg_voxels": 3786,
+  "n_verso_voxels": 0,
+  "vol_mean": 77.17889976501465,
+  "vol_nonzero_frac": 0.9999980926513672
+ },
+ {
+  "file": "PHerc1667_z47_y19_x13.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   47,
+   19,
+   13
+  ],
+  "level2_bbox_zyx": [
+   [
+    6016,
+    6144
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1664,
+    1792
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24064,
+    24576
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    6656,
+    7168
+   ]
+  ],
+  "n_ink_voxels": 2148,
+  "n_neg_voxels": 2326,
+  "n_verso_voxels": 3626,
+  "vol_mean": 62.41165018081665,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z29_y7_x15.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   7,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    896,
+    1024
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    3584,
+    4096
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 2362,
+  "n_neg_voxels": 209,
+  "n_verso_voxels": 2903,
+  "vol_mean": 54.48307704925537,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z48_y8_x13.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   48,
+   8,
+   13
+  ],
+  "level2_bbox_zyx": [
+   [
+    6144,
+    6272
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    1664,
+    1792
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24576,
+    25088
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    6656,
+    7168
+   ]
+  ],
+  "n_ink_voxels": 2042,
+  "n_neg_voxels": 1108,
+  "n_verso_voxels": 6297,
+  "vol_mean": 65.54414749145508,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z47_y17_x8.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   47,
+   17,
+   8
+  ],
+  "level2_bbox_zyx": [
+   [
+    6016,
+    6144
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    1024,
+    1152
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24064,
+    24576
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    4096,
+    4608
+   ]
+  ],
+  "n_ink_voxels": 3474,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 2669,
+  "vol_mean": 64.8404393196106,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z33_y6_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   33,
+   6,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    4224,
+    4352
+   ],
+   [
+    768,
+    896
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    16896,
+    17408
+   ],
+   [
+    3072,
+    3584
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 524,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 40170,
+  "vol_mean": 67.58018255233765,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z29_y7_x12.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   7,
+   12
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    896,
+    1024
+   ],
+   [
+    1536,
+    1664
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    3584,
+    4096
+   ],
+   [
+    6144,
+    6656
+   ]
+  ],
+  "n_ink_voxels": 439,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 53576,
+  "vol_mean": 54.38968849182129,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc1667_z51_y19_x11.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   51,
+   19,
+   11
+  ],
+  "level2_bbox_zyx": [
+   [
+    6528,
+    6656
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1408,
+    1536
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    26112,
+    26624
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    5632,
+    6144
+   ]
+  ],
+  "n_ink_voxels": 2394,
+  "n_neg_voxels": 4849,
+  "n_verso_voxels": 15677,
+  "vol_mean": 69.62551975250244,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z30_y15_x7.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   30,
+   15,
+   7
+  ],
+  "level2_bbox_zyx": [
+   [
+    3840,
+    3968
+   ],
+   [
+    1920,
+    2048
+   ],
+   [
+    896,
+    1024
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    15360,
+    15872
+   ],
+   [
+    7680,
+    8192
+   ],
+   [
+    3584,
+    4096
+   ]
+  ],
+  "n_ink_voxels": 671,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 1052,
+  "vol_mean": 74.54956245422363,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc1667_z34_y7_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   34,
+   7,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    4352,
+    4480
+   ],
+   [
+    896,
+    1024
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17408,
+    17920
+   ],
+   [
+    3584,
+    4096
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 2522,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 45256,
+  "vol_mean": 61.41414737701416,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z39_y11_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   39,
+   11,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    4992,
+    5120
+   ],
+   [
+    1408,
+    1536
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    19968,
+    20480
+   ],
+   [
+    5632,
+    6144
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 1917,
+  "n_neg_voxels": 1681,
+  "n_verso_voxels": 12678,
+  "vol_mean": 60.01586389541626,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z52_y17_x8.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   52,
+   17,
+   8
+  ],
+  "level2_bbox_zyx": [
+   [
+    6656,
+    6784
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    1024,
+    1152
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    26624,
+    27136
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    4096,
+    4608
+   ]
+  ],
+  "n_ink_voxels": 1505,
+  "n_neg_voxels": 2827,
+  "n_verso_voxels": 2766,
+  "vol_mean": 72.55421304702759,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z35_y12_x6.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   35,
+   12,
+   6
+  ],
+  "level2_bbox_zyx": [
+   [
+    4480,
+    4608
+   ],
+   [
+    1536,
+    1664
+   ],
+   [
+    768,
+    896
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17920,
+    18432
+   ],
+   [
+    6144,
+    6656
+   ],
+   [
+    3072,
+    3584
+   ]
+  ],
+  "n_ink_voxels": 2721,
+  "n_neg_voxels": 4704,
+  "n_verso_voxels": 26828,
+  "vol_mean": 69.68908834457397,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z43_y9_x16.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   43,
+   9,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    5504,
+    5632
+   ],
+   [
+    1152,
+    1280
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    22016,
+    22528
+   ],
+   [
+    4608,
+    5120
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 1340,
+  "n_neg_voxels": 4187,
+  "n_verso_voxels": 44553,
+  "vol_mean": 71.76162624359131,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z35_y9_x8.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   35,
+   9,
+   8
+  ],
+  "level2_bbox_zyx": [
+   [
+    4480,
+    4608
+   ],
+   [
+    1152,
+    1280
+   ],
+   [
+    1024,
+    1152
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17920,
+    18432
+   ],
+   [
+    4608,
+    5120
+   ],
+   [
+    4096,
+    4608
+   ]
+  ],
+  "n_ink_voxels": 5148,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 9310,
+  "vol_mean": 67.42332601547241,
+  "vol_nonzero_frac": 0.9999961853027344
+ },
+ {
+  "file": "PHerc1667_z43_y18_x10.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   43,
+   18,
+   10
+  ],
+  "level2_bbox_zyx": [
+   [
+    5504,
+    5632
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    1280,
+    1408
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    22016,
+    22528
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    5120,
+    5632
+   ]
+  ],
+  "n_ink_voxels": 2434,
+  "n_neg_voxels": 2962,
+  "n_verso_voxels": 1064,
+  "vol_mean": 59.0290584564209,
+  "vol_nonzero_frac": 0.9999971389770508
+ },
+ {
+  "file": "PHerc1667_z28_y7_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   7,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    896,
+    1024
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    3584,
+    4096
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 7664,
+  "n_neg_voxels": 72,
+  "n_verso_voxels": 1193,
+  "vol_mean": 57.47242879867554,
+  "vol_nonzero_frac": 0.999995231628418
+ },
+ {
+  "file": "PHerc1667_z42_y20_x13.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   42,
+   20,
+   13
+  ],
+  "level2_bbox_zyx": [
+   [
+    5376,
+    5504
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    1664,
+    1792
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    21504,
+    22016
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    6656,
+    7168
+   ]
+  ],
+  "n_ink_voxels": 4640,
+  "n_neg_voxels": 1172,
+  "n_verso_voxels": 2274,
+  "vol_mean": 56.70255947113037,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z46_y18_x18.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   46,
+   18,
+   18
+  ],
+  "level2_bbox_zyx": [
+   [
+    5888,
+    6016
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    2304,
+    2432
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    23552,
+    24064
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    9216,
+    9728
+   ]
+  ],
+  "n_ink_voxels": 3184,
+  "n_neg_voxels": 1468,
+  "n_verso_voxels": 650,
+  "vol_mean": 63.69869613647461,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z34_y10_x6.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   34,
+   10,
+   6
+  ],
+  "level2_bbox_zyx": [
+   [
+    4352,
+    4480
+   ],
+   [
+    1280,
+    1408
+   ],
+   [
+    768,
+    896
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17408,
+    17920
+   ],
+   [
+    5120,
+    5632
+   ],
+   [
+    3072,
+    3584
+   ]
+  ],
+  "n_ink_voxels": 4147,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 2373,
+  "vol_mean": 73.48379707336426,
+  "vol_nonzero_frac": 0.9999990463256836
+ },
+ {
+  "file": "PHerc1667_z28_y16_x7.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   16,
+   7
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    2048,
+    2176
+   ],
+   [
+    896,
+    1024
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    8192,
+    8704
+   ],
+   [
+    3584,
+    4096
+   ]
+  ],
+  "n_ink_voxels": 1442,
+  "n_neg_voxels": 979,
+  "n_verso_voxels": 6642,
+  "vol_mean": 80.70669889450073,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z40_y13_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   40,
+   13,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    5120,
+    5248
+   ],
+   [
+    1664,
+    1792
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    20480,
+    20992
+   ],
+   [
+    6656,
+    7168
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 1676,
+  "n_neg_voxels": 842,
+  "n_verso_voxels": 1364,
+  "vol_mean": 66.56263732910156,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z29_y16_x8.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   16,
+   8
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    2048,
+    2176
+   ],
+   [
+    1024,
+    1152
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    8192,
+    8704
+   ],
+   [
+    4096,
+    4608
+   ]
+  ],
+  "n_ink_voxels": 367,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 32924,
+  "vol_mean": 74.03586292266846,
+  "vol_nonzero_frac": 0.9999980926513672
+ },
+ {
+  "file": "PHerc1667_z29_y18_x15.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   18,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 497,
+  "n_neg_voxels": 11,
+  "n_verso_voxels": 8097,
+  "vol_mean": 62.09109449386597,
+  "vol_nonzero_frac": 0.999997615814209
+ },
+ {
+  "file": "PHerc1667_z39_y14_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   39,
+   14,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    4992,
+    5120
+   ],
+   [
+    1792,
+    1920
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    19968,
+    20480
+   ],
+   [
+    7168,
+    7680
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 3545,
+  "n_neg_voxels": 7645,
+  "n_verso_voxels": 7854,
+  "vol_mean": 67.68728160858154,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z42_y17_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   42,
+   17,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    5376,
+    5504
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    21504,
+    22016
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 3740,
+  "n_neg_voxels": 1860,
+  "n_verso_voxels": 805,
+  "vol_mean": 55.11999225616455,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z29_y8_x15.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   8,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 1411,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 3311,
+  "vol_mean": 53.799880027770996,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z44_y15_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   44,
+   15,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    5632,
+    5760
+   ],
+   [
+    1920,
+    2048
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    22528,
+    23040
+   ],
+   [
+    7680,
+    8192
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 2926,
+  "n_neg_voxels": 422,
+  "n_verso_voxels": 2737,
+  "vol_mean": 67.73031711578369,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z45_y11_x8.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   45,
+   11,
+   8
+  ],
+  "level2_bbox_zyx": [
+   [
+    5760,
+    5888
+   ],
+   [
+    1408,
+    1536
+   ],
+   [
+    1024,
+    1152
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    23040,
+    23552
+   ],
+   [
+    5632,
+    6144
+   ],
+   [
+    4096,
+    4608
+   ]
+  ],
+  "n_ink_voxels": 4181,
+  "n_neg_voxels": 3362,
+  "n_verso_voxels": 5794,
+  "vol_mean": 70.60330057144165,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z47_y8_x16.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   47,
+   8,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    6016,
+    6144
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24064,
+    24576
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 1237,
+  "n_neg_voxels": 657,
+  "n_verso_voxels": 17289,
+  "vol_mean": 56.46158981323242,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z50_y19_x17.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   50,
+   19,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    6400,
+    6528
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    25600,
+    26112
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 3338,
+  "n_neg_voxels": 2006,
+  "n_verso_voxels": 2014,
+  "vol_mean": 54.9799599647522,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z29_y8_x7.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   8,
+   7
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    896,
+    1024
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    3584,
+    4096
+   ]
+  ],
+  "n_ink_voxels": 1096,
+  "n_neg_voxels": 1733,
+  "n_verso_voxels": 0,
+  "vol_mean": 75.41003322601318,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z39_y13_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   39,
+   13,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    4992,
+    5120
+   ],
+   [
+    1664,
+    1792
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    19968,
+    20480
+   ],
+   [
+    6656,
+    7168
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 4024,
+  "n_neg_voxels": 672,
+  "n_verso_voxels": 9098,
+  "vol_mean": 59.31783390045166,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z29_y17_x8.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   17,
+   8
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    1024,
+    1152
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    4096,
+    4608
+   ]
+  ],
+  "n_ink_voxels": 1508,
+  "n_neg_voxels": 195,
+  "n_verso_voxels": 13134,
+  "vol_mean": 69.71423053741455,
+  "vol_nonzero_frac": 0.9999961853027344
+ },
+ {
+  "file": "PHerc1667_z28_y19_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   19,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 2814,
+  "n_neg_voxels": 2197,
+  "n_verso_voxels": 5819,
+  "vol_mean": 58.20293092727661,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z52_y18_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   52,
+   18,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    6656,
+    6784
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    26624,
+    27136
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 5074,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 4171,
+  "vol_mean": 71.24072647094727,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z41_y15_x19.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   41,
+   15,
+   19
+  ],
+  "level2_bbox_zyx": [
+   [
+    5248,
+    5376
+   ],
+   [
+    1920,
+    2048
+   ],
+   [
+    2432,
+    2560
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    20992,
+    21504
+   ],
+   [
+    7680,
+    8192
+   ],
+   [
+    9728,
+    10240
+   ]
+  ],
+  "n_ink_voxels": 2927,
+  "n_neg_voxels": 2305,
+  "n_verso_voxels": 250,
+  "vol_mean": 61.860459327697754,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z42_y17_x17.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   42,
+   17,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    5376,
+    5504
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    21504,
+    22016
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 3541,
+  "n_neg_voxels": 7,
+  "n_verso_voxels": 3244,
+  "vol_mean": 64.8176589012146,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z27_y18_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   27,
+   18,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    3456,
+    3584
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    13824,
+    14336
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 2243,
+  "n_neg_voxels": 2835,
+  "n_verso_voxels": 51,
+  "vol_mean": 62.48715591430664,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z53_y19_x11.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   53,
+   19,
+   11
+  ],
+  "level2_bbox_zyx": [
+   [
+    6784,
+    6912
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1408,
+    1536
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    27136,
+    27648
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    5632,
+    6144
+   ]
+  ],
+  "n_ink_voxels": 1453,
+  "n_neg_voxels": 1577,
+  "n_verso_voxels": 23553,
+  "vol_mean": 66.49850559234619,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z51_y20_x16.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   51,
+   20,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    6528,
+    6656
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    26112,
+    26624
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 2384,
+  "n_neg_voxels": 2375,
+  "n_verso_voxels": 3789,
+  "vol_mean": 59.697468757629395,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z44_y8_x16.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   44,
+   8,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    5632,
+    5760
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    22528,
+    23040
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 909,
+  "n_neg_voxels": 596,
+  "n_verso_voxels": 11866,
+  "vol_mean": 57.381134033203125,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z47_y17_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   47,
+   17,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    6016,
+    6144
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24064,
+    24576
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 5464,
+  "n_neg_voxels": 4641,
+  "n_verso_voxels": 934,
+  "vol_mean": 59.13863801956177,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z28_y18_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   18,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 2511,
+  "n_neg_voxels": 4225,
+  "n_verso_voxels": 1390,
+  "vol_mean": 65.81893348693848,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z34_y10_x16.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   34,
+   10,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    4352,
+    4480
+   ],
+   [
+    1280,
+    1408
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17408,
+    17920
+   ],
+   [
+    5120,
+    5632
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 5501,
+  "n_neg_voxels": 3677,
+  "n_verso_voxels": 0,
+  "vol_mean": 57.704923152923584,
+  "vol_nonzero_frac": 0.9998340606689453
+ },
+ {
+  "file": "PHerc1667_z47_y17_x19.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   47,
+   17,
+   19
+  ],
+  "level2_bbox_zyx": [
+   [
+    6016,
+    6144
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    2432,
+    2560
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24064,
+    24576
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    9728,
+    10240
+   ]
+  ],
+  "n_ink_voxels": 438,
+  "n_neg_voxels": 1733,
+  "n_verso_voxels": 10203,
+  "vol_mean": 71.33199262619019,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z50_y18_x17.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   50,
+   18,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    6400,
+    6528
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    25600,
+    26112
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 1339,
+  "n_neg_voxels": 2936,
+  "n_verso_voxels": 12436,
+  "vol_mean": 64.94123077392578,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z28_y6_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   6,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    768,
+    896
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    3072,
+    3584
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 1277,
+  "n_neg_voxels": 724,
+  "n_verso_voxels": 760,
+  "vol_mean": 72.76671075820923,
+  "vol_nonzero_frac": 0.9999933242797852
+ },
+ {
+  "file": "PHerc1667_z29_y6_x12.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   6,
+   12
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    768,
+    896
+   ],
+   [
+    1536,
+    1664
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    3072,
+    3584
+   ],
+   [
+    6144,
+    6656
+   ]
+  ],
+  "n_ink_voxels": 1486,
+  "n_neg_voxels": 2229,
+  "n_verso_voxels": 822,
+  "vol_mean": 50.94737529754639,
+  "vol_nonzero_frac": 0.9995155334472656
+ },
+ {
+  "file": "PHerc1667_z34_y13_x17.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   34,
+   13,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    4352,
+    4480
+   ],
+   [
+    1664,
+    1792
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17408,
+    17920
+   ],
+   [
+    6656,
+    7168
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 734,
+  "n_neg_voxels": 1118,
+  "n_verso_voxels": 5731,
+  "vol_mean": 67.09863138198853,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z46_y17_x19.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   46,
+   17,
+   19
+  ],
+  "level2_bbox_zyx": [
+   [
+    5888,
+    6016
+   ],
+   [
+    2176,
+    2304
+   ],
+   [
+    2432,
+    2560
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    23552,
+    24064
+   ],
+   [
+    8704,
+    9216
+   ],
+   [
+    9728,
+    10240
+   ]
+  ],
+  "n_ink_voxels": 1023,
+  "n_neg_voxels": 1780,
+  "n_verso_voxels": 25158,
+  "vol_mean": 64.60152339935303,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z51_y20_x15.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   51,
+   20,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    6528,
+    6656
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    26112,
+    26624
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 3556,
+  "n_neg_voxels": 458,
+  "n_verso_voxels": 10316,
+  "vol_mean": 68.30976104736328,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z24_y19_x10.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   24,
+   19,
+   10
+  ],
+  "level2_bbox_zyx": [
+   [
+    3072,
+    3200
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1280,
+    1408
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    12288,
+    12800
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    5120,
+    5632
+   ]
+  ],
+  "n_ink_voxels": 955,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 1063,
+  "vol_mean": 63.44696664810181,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z37_y15_x17.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   37,
+   15,
+   17
+  ],
+  "level2_bbox_zyx": [
+   [
+    4736,
+    4864
+   ],
+   [
+    1920,
+    2048
+   ],
+   [
+    2176,
+    2304
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    18944,
+    19456
+   ],
+   [
+    7680,
+    8192
+   ],
+   [
+    8704,
+    9216
+   ]
+  ],
+  "n_ink_voxels": 2305,
+  "n_neg_voxels": 5113,
+  "n_verso_voxels": 10908,
+  "vol_mean": 65.53957748413086,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z44_y9_x16.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   44,
+   9,
+   16
+  ],
+  "level2_bbox_zyx": [
+   [
+    5632,
+    5760
+   ],
+   [
+    1152,
+    1280
+   ],
+   [
+    2048,
+    2176
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    22528,
+    23040
+   ],
+   [
+    4608,
+    5120
+   ],
+   [
+    8192,
+    8704
+   ]
+  ],
+  "n_ink_voxels": 884,
+  "n_neg_voxels": 228,
+  "n_verso_voxels": 16122,
+  "vol_mean": 74.36126041412354,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z47_y19_x15.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   47,
+   19,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    6016,
+    6144
+   ],
+   [
+    2432,
+    2560
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24064,
+    24576
+   ],
+   [
+    9728,
+    10240
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 2370,
+  "n_neg_voxels": 4459,
+  "n_verso_voxels": 0,
+  "vol_mean": 63.34355401992798,
+  "vol_nonzero_frac": 0.9999985694885254
+ },
+ {
+  "file": "PHerc1667_z29_y18_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   29,
+   18,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    3712,
+    3840
+   ],
+   [
+    2304,
+    2432
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14848,
+    15360
+   ],
+   [
+    9216,
+    9728
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 2304,
+  "n_neg_voxels": 1061,
+  "n_verso_voxels": 11809,
+  "vol_mean": 63.9888072013855,
+  "vol_nonzero_frac": 0.9999995231628418
+ },
+ {
+  "file": "PHerc1667_z34_y8_x8.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   34,
+   8,
+   8
+  ],
+  "level2_bbox_zyx": [
+   [
+    4352,
+    4480
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    1024,
+    1152
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    17408,
+    17920
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    4096,
+    4608
+   ]
+  ],
+  "n_ink_voxels": 5354,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 700,
+  "vol_mean": 66.78790855407715,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z48_y13_x9.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   48,
+   13,
+   9
+  ],
+  "level2_bbox_zyx": [
+   [
+    6144,
+    6272
+   ],
+   [
+    1664,
+    1792
+   ],
+   [
+    1152,
+    1280
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    24576,
+    25088
+   ],
+   [
+    6656,
+    7168
+   ],
+   [
+    4608,
+    5120
+   ]
+  ],
+  "n_ink_voxels": 2575,
+  "n_neg_voxels": 6005,
+  "n_verso_voxels": 0,
+  "vol_mean": 67.11572790145874,
+  "vol_nonzero_frac": 0.9999980926513672
+ },
+ {
+  "file": "PHerc1667_z52_y20_x15.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   52,
+   20,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    6656,
+    6784
+   ],
+   [
+    2560,
+    2688
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    26624,
+    27136
+   ],
+   [
+    10240,
+    10752
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 357,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 30064,
+  "vol_mean": 66.74334049224854,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z46_y10_x19.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   46,
+   10,
+   19
+  ],
+  "level2_bbox_zyx": [
+   [
+    5888,
+    6016
+   ],
+   [
+    1280,
+    1408
+   ],
+   [
+    2432,
+    2560
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    23552,
+    24064
+   ],
+   [
+    5120,
+    5632
+   ],
+   [
+    9728,
+    10240
+   ]
+  ],
+  "n_ink_voxels": 4392,
+  "n_neg_voxels": 0,
+  "n_verso_voxels": 335,
+  "vol_mean": 60.11662673950195,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z50_y13_x21.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   50,
+   13,
+   21
+  ],
+  "level2_bbox_zyx": [
+   [
+    6400,
+    6528
+   ],
+   [
+    1664,
+    1792
+   ],
+   [
+    2688,
+    2816
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    25600,
+    26112
+   ],
+   [
+    6656,
+    7168
+   ],
+   [
+    10752,
+    11264
+   ]
+  ],
+  "n_ink_voxels": 2735,
+  "n_neg_voxels": 1663,
+  "n_verso_voxels": 0,
+  "vol_mean": 68.60565710067749,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z53_y8_x14.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   53,
+   8,
+   14
+  ],
+  "level2_bbox_zyx": [
+   [
+    6784,
+    6912
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    1792,
+    1920
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    27136,
+    27648
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    7168,
+    7680
+   ]
+  ],
+  "n_ink_voxels": 2169,
+  "n_neg_voxels": 4859,
+  "n_verso_voxels": 0,
+  "vol_mean": 68.82911586761475,
+  "vol_nonzero_frac": 1.0
+ },
+ {
+  "file": "PHerc1667_z28_y8_x15.npz",
+  "scroll": "PHerc1667",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1667/volumes/20251217075048-2.399um-0.2m-78keV-masked.zarr",
+  "zarr_level": 2,
+  "chunk_zyx": [
+   28,
+   8,
+   15
+  ],
+  "level2_bbox_zyx": [
+   [
+    3584,
+    3712
+   ],
+   [
+    1024,
+    1152
+   ],
+   [
+    1920,
+    2048
+   ]
+  ],
+  "level0_bbox_zyx": [
+   [
+    14336,
+    14848
+   ],
+   [
+    4096,
+    4608
+   ],
+   [
+    7680,
+    8192
+   ]
+  ],
+  "n_ink_voxels": 501,
+  "n_neg_voxels": 1869,
+  "n_verso_voxels": 12010,
+  "vol_mean": 48.81986713409424,
+  "vol_nonzero_frac": 0.9999508857727051
+ }
+]

@@ -6,6 +6,10 @@ Compliance guarantees:
   - Supports Exception 1 (optional --umbilicus file) and Exception 2 (3D Hann-weighted overlapping tile blending).
   - Applies identical weights and normalization across all scrolls (zero per-scroll tuning).
   - Streams directly from local OME-Zarr directories or public HTTPS S3 OME-Zarr URLs.
+  - v0.2.0: --weights accepts a single .pt checkpoint (v0.1.0 behaviour) or an ensemble spec (.json,
+    format "ink3d-ensemble-v1") whose members' sigmoid probabilities are averaged; optional 8-flip
+    test-time augmentation (--tta / --no-tta). Default weights: the GPU extra-data three-seed
+    ensemble with TTA (weights/gpu/ink3d_gpu_extra_ensemble3.json).
 """
 from __future__ import annotations
 import os, sys, json, time, argparse
@@ -112,11 +116,82 @@ def tile_starts(start: int, end: int, crop: int, stride: int) -> list[int]:
     return pts
 
 
+DEFAULT_WEIGHTS = "weights/gpu/ink3d_gpu_extra_ensemble3.json"
+
+
+def load_weights(weights_path: str, device: torch.device) -> tuple[list[torch.nn.Module], bool, dict]:
+    """Load a single .pt checkpoint or an ensemble spec (.json listing member .pt files).
+
+    Returns (models, default_tta, metadata). Member paths in a spec are resolved relative to the spec file.
+    Float16 state dicts (GPU checkpoints) are loaded into the float32 model.
+    """
+    weights_path = os.fspath(weights_path)
+    if weights_path.endswith(".json"):
+        with open(weights_path) as f:
+            spec = json.load(f)
+        if spec.get("format") != "ink3d-ensemble-v1":
+            raise ValueError(f"Unsupported weights spec format in {weights_path}: {spec.get('format')!r}")
+        base = os.path.dirname(os.path.abspath(weights_path))
+        member_paths = [m if os.path.isabs(m) else os.path.join(base, m) for m in spec["members"]]
+        default_tta = bool(spec.get("tta", False))
+        meta = dict(spec)
+    else:
+        member_paths = [weights_path]
+        default_tta = False
+        meta = {}
+    models = []
+    for mp in member_paths:
+        ckpt = torch.load(mp, map_location="cpu", weights_only=False)
+        model = Ink3DSheetUNet(
+            in_channels=int(ckpt.get("in_channels", 5)),
+            base_channels=int(ckpt.get("base_channels", 16)),
+        )
+        sd = {k: (v.float() if torch.is_floating_point(v) else v) for k, v in ckpt["state_dict"].items()}
+        model.load_state_dict(sd)
+        model = model.to(device).eval()
+        models.append(model)
+        for k in ("preferred_recto_slab_voxels", "voxel_size_um_train"):
+            if k in ckpt and k not in meta:
+                meta[k] = ckpt[k]
+    meta["member_paths"] = member_paths
+    return models, default_tta, meta
+
+
+def tta_flip_dims() -> list[list[int]]:
+    """All 8 combinations of flips along z, y, x (tensor dims 2, 3, 4), identity first."""
+    out = []
+    for fz in (False, True):
+        for fy in (False, True):
+            for fx in (False, True):
+                out.append([d for d, f in zip((2, 3, 4), (fz, fy, fx)) if f])
+    return out
+
+
+@torch.no_grad()
+def predict_crop(models: list[torch.nn.Module], feats: np.ndarray, device: torch.device, tta: bool = False) -> np.ndarray:
+    """Mean sigmoid probability over ensemble members and (optionally) the 8 flip TTAs."""
+    x0 = torch.from_numpy(np.ascontiguousarray(feats[None])).to(device)
+    acc = None
+    n = 0
+    for model in models:
+        for dims in (tta_flip_dims() if tta else [[]]):
+            x = torch.flip(x0, dims) if dims else x0
+            p = torch.sigmoid(model(x).float())
+            if dims:
+                p = torch.flip(p, dims)
+            acc = p if acc is None else acc + p
+            n += 1
+    return (acc / n)[0, 0].cpu().numpy()
+
+
 def main():
     parser = argparse.ArgumentParser(description="Run 3D ink detection over a whole volume or z-ROI.")
     parser.add_argument("--volume", required=True, help="Local OME-Zarr path or HTTPS S3 OME-Zarr URL.")
     parser.add_argument("--level", default="0", help="Zarr pyramid level (default: 0 for 8-9 um Grand Prize volumes).")
-    parser.add_argument("--weights", default="weights/ink3d_sheetnet_9um.pt", help="Path to trained model checkpoint.")
+    parser.add_argument("--weights", default=DEFAULT_WEIGHTS, help="Single .pt checkpoint, or an ensemble spec .json (default: GPU extra-data 3-seed ensemble with TTA).")
+    tta_group = parser.add_mutually_exclusive_group()
+    tta_group.add_argument("--tta", dest="tta", action="store_true", default=None, help="Enable 8-flip test-time augmentation.")
+    tta_group.add_argument("--no-tta", dest="tta", action="store_false", help="Disable test-time augmentation.")
     parser.add_argument("--output", required=True, help="Output Zarr path for uint8 (0..255) 3D ink probability volume.")
     parser.add_argument("--voxel-size-um", type=float, default=9.362, help="Isotropic voxel pitch in micrometers.")
     parser.add_argument("--crop-size", type=int, default=128, help="Cubic inference crop size in voxels (must be <= 2.5 mm).")
@@ -139,13 +214,8 @@ def main():
         )
 
     device = torch.device("cuda" if (args.device == "auto" and torch.cuda.is_available()) or args.device == "cuda" else "cpu")
-    ckpt = torch.load(args.weights, map_location=device, weights_only=False)
-    model = Ink3DSheetUNet(
-        in_channels=int(ckpt.get("in_channels", 5)),
-        base_channels=int(ckpt.get("base_channels", 16)),
-    ).to(device)
-    model.load_state_dict(ckpt["state_dict"])
-    model.eval()
+    models, default_tta, ckpt = load_weights(args.weights, device)
+    use_tta = default_tta if args.tta is None else bool(args.tta)
 
     reader = ZarrVolumeReader(args.volume, level=args.level)
     D, H, W = reader.shape
@@ -155,6 +225,7 @@ def main():
     roi_shape = (z1 - z0, y1 - y0, x1 - x0)
 
     print(f"Volume: {args.volume} (level {args.level}) | shape={reader.shape}")
+    print(f"Weights: {args.weights} | models={len(models)} | tta={use_tta} ({8 if use_tta else 1} flips)")
     print(f"ROI z=[{z0},{z1}) y=[{y0},{y1}) x=[{x0},{x1}) -> {roi_shape} | crop={args.crop_size}^3 ({crop_mm:.3f} mm <= 2.5 mm) | stride={args.stride} | device={device}")
 
     zs = tile_starts(z0, z1, args.crop_size, args.stride)
@@ -178,6 +249,9 @@ def main():
         "crop_size_mm": round(crop_mm, 4),
         "stride_voxels": args.stride,
         "preferred_recto_slab_voxels": int(ckpt.get("preferred_recto_slab_voxels", 5)),
+        "weights": args.weights,
+        "n_ensemble_members": len(models),
+        "tta": bool(use_tta),
         "scale_note": "uint8 probability = round(p * 255)",
     })
 
@@ -201,9 +275,7 @@ def main():
                     tiles_skipped += 1
                     continue
                 feats = compute_sheet_features(crop_u8)
-                with torch.no_grad():
-                    x_t = torch.from_numpy(feats[None]).to(device)
-                    prob = torch.sigmoid(model(x_t)).squeeze(0).squeeze(0).cpu().numpy()
+                prob = predict_crop(models, feats, device, tta=use_tta)
                 tiles_run += 1
 
                 oz1 = min(z1, tz + args.crop_size) - tz
@@ -230,6 +302,9 @@ def main():
         "level": args.level,
         "roi_zyx": [[z0, z1], [y0, y1], [x0, x1]],
         "output_zarr": args.output,
+        "weights": args.weights,
+        "n_ensemble_members": len(models),
+        "tta": bool(use_tta),
         "crop_size_voxels": args.crop_size,
         "crop_size_mm": round(crop_mm, 4),
         "total_tiles": total_tiles,

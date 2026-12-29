@@ -1,0 +1,17 @@
+{
+  "id": "audreyevans/vesuvius-3d-ink-gpu-train",
+  "title": "vesuvius-3d-ink-gpu-train",
+  "code_file": "train_gpu.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "audreyevans/vesuvius-3d-ink-chunks"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
